@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Newsletter bar */
+.newsletter-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #eee;
+  padding: 1rem;
+}
+.newsletter-bar h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+.newsletter-form {
+  margin-left: auto;
+  display: flex;
+  gap: .5rem;
+}
+.newsletter-form input[type="email"] {
+  padding: .5rem .75rem;
+  min-width: 500px;
+}
+.newsletter-form button {
+  padding: .5rem .9rem;
+  cursor: pointer;
+}
+
+/* Footer */
+.devdeakin-footer {
+  background: #2a7c80;
+  color: #100f0f;
+  padding: 2rem 1rem;
+}
+.devdeakin-footer a {
+  color: #080707;
+  text-decoration: none;
+}
+.devdeakin-footer .cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+.devdeakin-footer h2 {
+  margin-top: 0;
+}
+.devdeakin-footer ul {
+  list-style: none;
+  margin: .5rem 0 0;
+  padding: 0;
+}
+.devdeakin-footer .socials img {
+  width: 36px;
+  height: 36px;
+  margin-right: .5rem;
+  background: #fff;
+  border-radius: 6px;
+}
+.devdeakin-footer .brand {
+  text-align: center;
+  font-weight: 700;
+  margin-top: 1.5rem;
+}
+.devdeakin-footer .policies {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: .75rem;
+}
